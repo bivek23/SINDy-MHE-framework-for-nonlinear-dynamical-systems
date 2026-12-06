@@ -55,10 +55,25 @@ The hydraulic four-bar mechanism is simulated to generate time-series data under
 
 SINDy is used to identify a sparse and interpretable representation of the nonlinear system dynamics from simulated data.
 
+<p align="center">
+  <img src="figures/SINDy_result.png" width="700">
+</p>
+
+<p align="center">
+  <em>Figure 2. SINDy Result</em>
+</p>
 
 ### 3. Moving Horizon Estimation (MHE)
 
 An optimization-based MHE framework is implemented to estimate system states and unknown parameters using measurement data and the identified model.
+
+<p align="center">
+  <img src="figures/MHE_result.png" width="700">
+</p>
+
+<p align="center">
+  <em>Figure 2. MHE Result</em>
+</p>
 
 ### 4. Performance Evaluation
 
