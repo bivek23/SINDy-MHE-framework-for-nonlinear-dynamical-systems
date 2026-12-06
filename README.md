@@ -109,4 +109,4 @@ This project is based on my MSc thesis:
 
 ## MATLAB Code
 
-Run the four_bar_final_code.m
+Run the *four_bar_final_code.m*
