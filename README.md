@@ -8,6 +8,14 @@ The project investigates data-driven nonlinear system identification and online 
 
 The objective is to identify an interpretable mathematical model from simulated time-series data using SINDy and subsequently employ MHE for online estimation under noisy and partially observable conditions.
 
+<p align="center">
+  <img src="figures/Four_Bar.png" width="700">
+</p>
+
+<p align="center">
+  <em>Figure 1. Hydraulically Actuated Four Bar Mechanism.</em>
+</p>
+
 ## Objectives
 
 - Develop a nonlinear dynamical model of a hydraulically actuated four-bar mechanism.
@@ -38,6 +46,7 @@ The hydraulic four-bar mechanism is simulated to generate time-series data under
 ### 2. Sparse Identification of Nonlinear Dynamics (SINDy)
 
 SINDy is used to identify a sparse and interpretable representation of the nonlinear system dynamics from simulated data.
+
 
 ### 3. Moving Horizon Estimation (MHE)
 
