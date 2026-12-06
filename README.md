@@ -16,6 +16,14 @@ The objective is to identify an interpretable mathematical model from simulated 
   <em>Figure 1. Hydraulically Actuated Four Bar Mechanism.</em>
 </p>
 
+<p align="center">
+  <img src="figures/Hydraulic_circuit.png" width="700">
+</p>
+
+<p align="center">
+  <em>Figure 2. Hydraulic Circuit Used</em>
+</p>
+
 ## Objectives
 
 - Develop a nonlinear dynamical model of a hydraulically actuated four-bar mechanism.
