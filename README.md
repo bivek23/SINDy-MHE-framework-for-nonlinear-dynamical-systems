@@ -106,3 +106,7 @@ The framework is evaluated by comparing estimated and reference trajectories and
 This project is based on my MSc thesis:
 
 [Sparse Identification and Parameter Estimation of Nonlinear Dynamical Systems using SINDy-MHE Framework](https://urn.fi/URN:NBN:fi-fe2026052151725)
+
+## MATLAB Code
+
+Run the four_bar_final_code.m
